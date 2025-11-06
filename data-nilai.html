@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lihat Data Mahasiswa</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <div class="toast-container"></div>
+
+    <div class="container my-5">
+        
+        <div class="d-flex justify-content-between align-items-center mb-5 border-bottom pb-2">
+            <h4 class="text-primary font-weight-bold">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Portal Akademik</span>
+            </h4>
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link text-muted" href="index.html">
+                        <i class="fas fa-plus-circle"></i> Input Nilai
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-primary font-weight-bold" href="data-nilai.html">
+                        <i class="fas fa-table"></i> Lihat Data
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card shadow-lg p-4 border-0 rounded-lg">
+            <div class="card-body">
+                <h3 class="card-title text-center mb-4">
+                    <i class="fas fa-table"></i>
+                    <span>Data Nilai Mahasiswa</span>
+                </h3>
+                
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped table-bordered text-center">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th>No.</th>
+                                <th>Nama Lengkap</th> 
+                                <th>NIM</th> 
+                                <th>Mata Kuliah</th>
+                                <th>Nilai</th>
+                            </tr>
+                        </thead>
+                        <tbody id="nilaiTableBody">
+                            <tr><td colspan="5" class="text-center text-info"><div class="spinner-border spinner-border-sm"></div> Memuat data...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/logic.js"></script>
+</body>
+</html>
